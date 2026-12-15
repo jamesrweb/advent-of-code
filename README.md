@@ -10,11 +10,11 @@ and the stars earned.
 ## Features
 
 - One self-contained directory per puzzle, `YYYY/<day> - <name>/`, with the
-  input files and the solution
+  input files and the solution.
 - Languages vary per puzzle by choice. `JavaScript`, `TypeScript`, `Python`,
   `Ruby`, `Haskell`, `Rust`, `C`, `C#`, `F#`, `PHP`, `Kotlin`, and `Elm` have
-  all been used
-- Per-year summaries with per-day results tables
+  all been used.
+- Per-year summaries with per-day results tables.
 
 ## Installation
 
@@ -48,22 +48,22 @@ the root workspace with `pnpm install`.
 ## Repository layout
 
 ```
-./                         # repository root
-├── .agents/               # agent configuration (DotAgents protocol)
-├── .github/               # CI workflow, Dependabot config, PR template
-├── 2020/ ... 2025/        # one directory per puzzle, grouped by year
-├── .gitattributes         # git attributes
-├── .gitignore             # git ignore rules
-├── .stylish-haskell.yaml  # Haskell formatter config
-├── AGENTS.md              # agent-facing guide
-├── biome.json             # Biome config for the JS/TS puzzles
-├── CLAUDE.md              # symlink to AGENTS.md
-├── LICENSE                # MIT licence
-├── package.json           # root scripts fanning out per language
-├── pnpm-lock.yaml         # single root lockfile
-├── pnpm-workspace.yaml    # workspace member globs
-├── README.md              # this file
-└── rust-toolchain.toml    # Rust toolchain channel
+./                         # repository root.
+├── .agents/               # agent configuration (DotAgents protocol).
+├── .github/               # CI workflow, Dependabot config, PR template.
+├── 2020/ ... 2025/        # one directory per puzzle, grouped by year.
+├── .gitattributes         # git attributes.
+├── .gitignore             # git ignore rules.
+├── .stylish-haskell.yaml  # Haskell formatter config.
+├── AGENTS.md              # agent-facing guide.
+├── biome.json             # Biome config for the JS/TS puzzles.
+├── CLAUDE.md              # symlink to AGENTS.md.
+├── LICENSE                # MIT licence.
+├── package.json           # root scripts fanning out per language.
+├── pnpm-lock.yaml         # single root lockfile.
+├── pnpm-workspace.yaml    # workspace member globs.
+├── README.md              # this file.
+└── rust-toolchain.toml    # Rust toolchain channel.
 ```
 
 Each puzzle's solution runs with its own language's toolchain. JavaScript

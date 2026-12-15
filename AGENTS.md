@@ -11,26 +11,26 @@ Kotlin, and Elm.
 ## Layout
 
 ```
-./                         # repository root
-├── .agents/               # agent configuration (DotAgents protocol)
-├── .git/                  # git internals
-├── .github/               # CI workflow, Dependabot config, PR template
-├── .idea/                 # JetBrains IDE state, gitignored
-├── .venv/                 # Python virtual environment, gitignored
-├── <YYYY>/                # one directory per puzzle year
-├── node_modules/          # installed dependencies, gitignored
-├── .gitattributes         # git attributes
-├── .gitignore             # git ignore rules
-├── .stylish-haskell.yaml  # stylish-haskell configuration
-├── AGENTS.md              # this file
-├── biome.json             # Biome configuration
-├── CLAUDE.md              # symlink to AGENTS.md
-├── LICENSE                # MIT licence
-├── package.json           # pnpm manifest and per-language scripts
-├── pnpm-lock.yaml         # pnpm lockfile
-├── pnpm-workspace.yaml    # pnpm workspace settings (year globs)
-├── README.md              # human-facing documentation
-└── rust-toolchain.toml    # Rust toolchain pin
+./                         # repository root.
+├── .agents/               # agent configuration (DotAgents protocol).
+├── .git/                  # git internals.
+├── .github/               # CI workflow, Dependabot config, PR template.
+├── .idea/                 # JetBrains IDE state, gitignored.
+├── .venv/                 # Python virtual environment, gitignored.
+├── <YYYY>/                # one directory per puzzle year.
+├── node_modules/          # installed dependencies, gitignored.
+├── .gitattributes         # git attributes.
+├── .gitignore             # git ignore rules.
+├── .stylish-haskell.yaml  # stylish-haskell configuration.
+├── AGENTS.md              # this file.
+├── biome.json             # Biome configuration.
+├── CLAUDE.md              # symlink to AGENTS.md.
+├── LICENSE                # MIT licence.
+├── package.json           # pnpm manifest and per-language scripts.
+├── pnpm-lock.yaml         # pnpm lockfile.
+├── pnpm-workspace.yaml    # pnpm workspace settings (year globs).
+├── README.md              # human-facing documentation.
+└── rust-toolchain.toml    # Rust toolchain pin.
 ```
 
 Each `YYYY/<day> - <name>/` directory is a self-contained puzzle with its input
@@ -97,9 +97,9 @@ releases locally.
 
 ## Pointers
 
-- `.agents/agents.md` - the slim agent guidelines for this repository
-- `.agents/knowledge/repo-overview/` - the injected repo overview note
-- `README.md` - the human-facing documentation
+- `.agents/agents.md`: the slim agent guidelines for this repository.
+- `.agents/knowledge/repo-overview/`: the injected repo overview note.
+- `README.md`: the human-facing documentation.
 
 ## Open topics
 
