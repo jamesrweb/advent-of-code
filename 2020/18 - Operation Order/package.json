@@ -16,11 +16,11 @@
     "start": "npm run build && node ./dist"
   },
   "dependencies": {
-    "mathjs": "^15.2.0"
+    "mathjs": "^15.3.0"
   },
   "devDependencies": {
     "@types/mathjs": "^9.4.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
   }
 }
