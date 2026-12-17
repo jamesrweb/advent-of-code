@@ -1,7 +1,4 @@
 from collections import defaultdict
-from typing import Dict
-
-type Scores = Dict[str, int]
 
 
 def optimise_program(program: str) -> str:
@@ -50,9 +47,9 @@ def solve(waypoints: str, program: str) -> int:
 
 
 with open("input.txt", "r") as f:
-    pattern = "roygbv"
-    waypoints = pattern * 1078
     program = f.read()
+    optimised_program = optimise_program(program)
+    waypoints = "roygbv" * 1078
 
     print(f"part_one: {solve(waypoints, program)}")
-    print(f"part_two: {solve(waypoints, optimise_program(program))}")
+    print(f"part_two: {solve(waypoints, optimised_program)}")
