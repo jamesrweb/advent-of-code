@@ -1,10 +1,12 @@
 ---
-kind: note
-id: repo-overview
-title: Repo overview - advent-of-code
 context: auto
+createdAt: 1794110215
+id: repo-overview
+kind: note
 summary: What the Advent of Code repository is, how puzzles are laid out across languages and years, and how CI checks them.
 tags: overview, architecture, advent-of-code, polyglot
+title: Repo overview - advent-of-code
+updatedAt: 1797508800
 ---
 
 # Repo overview - advent-of-code
