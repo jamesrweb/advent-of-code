@@ -1,6 +1,11 @@
 import * as fs from "node:fs/promises";
 import * as os from "node:os";
 
+/**
+ * Loads and parses the container IDs from the input file.
+ *
+ * @return {Promise<number[]>}
+ */
 async function fetchContainerIds() {
   const containerIds = await fs.readFile("input.txt", "utf8");
 
@@ -11,6 +16,21 @@ async function fetchContainerIds() {
     .map((line) => Number.parseInt(line, 10));
 }
 
+/**
+ * Calculates the product of the three most relevant container IDs.
+ *
+ * The container IDs are counted and then sorted by how often they occur:
+ *
+ * - The 3 most frequent first for part one.
+ * - The 3 least frequent first for part two.
+ *
+ * These are subsequently multiplied together.
+ *
+ * @param {number[]} containerIds
+ * @param {boolean} isPartOne
+ *
+ * @return {number}
+ */
 function solve(containerIds, isPartOne) {
   const counts = containerIds.reduce((counts, containerId) => {
     const current = counts.get(containerId) ?? 0;
